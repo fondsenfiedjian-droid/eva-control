@@ -1,0 +1,14 @@
+{
+  "project_id": "EVA-CONTROL-MERGE-001",
+  "version": "0.2.0-integration",
+  "current_operation": "001.03",
+  "executor": "Grok",
+  "repository": "https://github.com/fondsenfiedjian-droid/eva-control",
+  "branch": "integration/eva-control-merge-001",
+  "checked_code_sha": "e258a10d6cb65a50f8bd5c03ab95fdcfb5040753",
+  "first_docs_commit_sha": "52b59652644546548ad6b80c2dba15a07933a0cb",
+  "handover_commit_sha": "8d0f10ed1f55c4aa781484b6c3edd4de5b7221c3",
+  "status": "IN_PROGRESS",
+  "blockers": ["Coordination Center originals require ChatGPT sign-in. Published site was not changed."],
+  "next_operation": "001.04 remains blocked until the owner exports the main site sources."
+}
