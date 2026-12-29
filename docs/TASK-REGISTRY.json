@@ -1,0 +1,8 @@
+{
+  "project_id": "EVA-CONTROL-MERGE-001",
+  "tasks": [
+    {"id": "EVA-CONTROL-MERGE-001.02-C", "operationId": "001.02-C", "title": "Идентифицировать оригиналы основного Coordination Center", "projectId": "control", "assigneeId": "grok", "priority": "critical", "status": "blocked", "result": "Оригинал недоступен без входа в ChatGPT Sites.", "evidence": "https://eva-coordination-center.whitecoconut5.chatgpt.site/", "nextStep": "Экспорт исходников владельцем."},
+    {"id": "EVA-CONTROL-MERGE-001.02-D", "operationId": "001.02-D", "title": "Резервные архивы и SHA-256", "projectId": "control", "assigneeId": "grok", "priority": "high", "status": "result_registered", "result": "Архив EVA Control проверен. Архив основного сайта не создан.", "evidence": "2076c75c33f50bc650ef27ba084325239a3e3760023afabe7082ea46f95c9379", "nextStep": "Архив основного сайта после экспорта."},
+    {"id": "EVA-CONTROL-MERGE-001.03", "operationId": "001.03", "title": "Изолированная ветка integration/eva-control-merge-001", "projectId": "control", "assigneeId": "grok", "priority": "high", "status": "in_progress", "result": "Ветка создана от main. main не изменён.", "evidence": "см. docs/HANDOVER.md", "nextStep": "001.04 после снятия блокера исходников."}
+  ]
+}

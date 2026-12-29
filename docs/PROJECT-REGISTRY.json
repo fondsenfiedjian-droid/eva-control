@@ -1,0 +1,11 @@
+{
+  "project_id": "EVA-CONTROL-MERGE-001",
+  "projects": [
+    {"id": "tennis", "name": "EVA Tennis Intelligence", "status": "restricted", "source": "Репозиторий проверен только на чтение.", "repo": "fondsenfiedjian-droid/tennis-value-scanner", "sha": "91c46a9a8bc85b556e1e8be7603fafe925434ea6", "constraint": "Аналитическое ядро не изменять."},
+    {"id": "secretary", "name": "EVA Secretary", "status": "unconfirmed", "source": "Назван в задании. Источник в этом сеансе не найден.", "repo": null, "sha": null, "constraint": "Не приписывать показатели."},
+    {"id": "advertising", "name": "EVA Advertising", "status": "unconfirmed", "source": "Назван в задании. Источник не подтверждён.", "repo": null, "sha": null, "constraint": "Не приписывать показатели."},
+    {"id": "studio", "name": "EVA Studio", "status": "unconfirmed", "source": "Назван в задании. Источник не подтверждён.", "repo": null, "sha": null, "constraint": "Не приписывать показатели."},
+    {"id": "infrastructure", "name": "EVA Infrastructure", "status": "unconfirmed", "source": "Назван в задании. Источник не подтверждён.", "repo": null, "sha": null, "constraint": "Не приписывать показатели."},
+    {"id": "control", "name": "EVA Control Center", "status": "confirmed", "source": "GitHub main и GitHub Pages. Архив оригинала проверен по SHA-256.", "repo": "fondsenfiedjian-droid/eva-control", "sha": "e258a10d6cb65a50f8bd5c03ab95fdcfb5040753", "constraint": "main и опубликованный сайт не перезаписывать до приёмки."}
+  ]
+}
