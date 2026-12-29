@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>EVA Control — Управление разработкой и мониторинг</title>
+    <title>EVA Coordination Center — Оперативный штаб</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <script>
@@ -30,19 +30,19 @@
 </head>
 <body class="bg-eva-dark text-gray-100 min-h-screen">
     <!-- Header -->
-    <header class="bg-eva-card border-b border-slate-800 px-6 py-4 flex items-center justify-between sticky top-0 z-50">
+    <header class="bg-eva-card border-b border-slate-800 px-4 md:px-6 py-4 flex items-center justify-between sticky top-0 z-50">
         <div class="flex items-center gap-3">
             <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center text-white font-bold text-lg">E</div>
             <div>
-                <h1 class="text-xl font-semibold">EVA <span class="text-blue-400">Control</span></h1>
-                <p class="text-xs text-gray-400">Управление разработкой и мониторинг процессов</p>
+                <h1 class="text-lg md:text-xl font-semibold">EVA <span class="text-blue-400">Coordination Center</span></h1>
+                <p class="text-xs text-gray-400">Оперативный штаб управления разработками</p>
             </div>
         </div>
-        <div class="flex items-center gap-6">
-            <div class="text-sm text-gray-300"><i class="far fa-clock mr-1"></i> <span id="time"></span></div>
+        <div class="flex items-center gap-4 md:gap-6">
+            <div class="text-sm text-gray-300 hidden sm:block"><i class="far fa-clock mr-1"></i> <span id="time"></span></div>
             <div class="flex items-center gap-2 text-sm">
                 <span class="w-2 h-2 bg-green-400 rounded-full"></span>
-                <span class="text-green-400">Все системы в норме</span>
+                <span class="text-green-400 hidden sm:inline">Все системы в норме</span>
             </div>
         </div>
     </header>
@@ -73,12 +73,12 @@
         </aside>
 
         <!-- Main -->
-        <main class="flex-1 p-6 lg:p-8">
+        <main class="flex-1 p-4 md:p-6 lg:p-8">
             <!-- Quick Stats -->
             <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
                 <div class="bg-eva-card rounded-xl p-5 border border-slate-800">
                     <p class="text-gray-400 text-sm">Активные задачи</p>
-                    <p class="text-3xl font-bold mt-1">18</p>
+                    <p class="text-3xl font-bold mt-1">17</p>
                     <p class="text-xs text-blue-400 mt-2">3 в работе у ИИ</p>
                 </div>
                 <div class="bg-eva-card rounded-xl p-5 border border-slate-800">
@@ -87,27 +87,25 @@
                     <p class="text-xs text-green-400 mt-2">Все онлайн</p>
                 </div>
                 <div class="bg-eva-card rounded-xl p-5 border border-slate-800">
-                    <p class="text-gray-400 text-sm">Процессы</p>
-                    <p class="text-3xl font-bold mt-1">7</p>
-                    <p class="text-xs text-green-400 mt-2">Работают штатно</p>
+                    <p class="text-gray-400 text-sm">Проекты</p>
+                    <p class="text-3xl font-bold mt-1">5</p>
+                    <p class="text-xs text-green-400 mt-2">Активны</p>
                 </div>
                 <div class="bg-eva-card rounded-xl p-5 border border-slate-800">
                     <p class="text-gray-400 text-sm">Готово сегодня</p>
-                    <p class="text-3xl font-bold mt-1">5</p>
-                    <p class="text-xs text-gray-400 mt-2">+2 за последний час</p>
+                    <p class="text-3xl font-bold mt-1">4</p>
+                    <p class="text-xs text-gray-400 mt-2">+1 за последний час</p>
                 </div>
             </div>
 
             <!-- Agents + Tasks -->
-            <div class="grid grid-cols-1 xl:grid-cols-3 gap-6">
+            <div class="grid grid-cols-1 xl:grid-cols-3 gap-6 mb-6">
                 <!-- Agents -->
                 <div class="xl:col-span-1 bg-eva-card rounded-xl border border-slate-800">
                     <div class="p-5 border-b border-slate-800">
                         <h2 class="font-semibold">ИИ-агенты</h2>
                     </div>
-                    <div class="p-4 space-y-3" id="agents">
-                        <!-- filled by JS -->
-                    </div>
+                    <div class="p-4 space-y-3" id="agents"></div>
                 </div>
 
                 <!-- Active Tasks -->
@@ -116,26 +114,29 @@
                         <h2 class="font-semibold">Текущие задачи</h2>
                         <button class="text-sm bg-blue-600 hover:bg-blue-700 px-3 py-1.5 rounded-lg transition">+ Новая задача</button>
                     </div>
-                    <div class="divide-y divide-slate-800" id="tasks">
-                        <!-- filled by JS -->
-                    </div>
+                    <div class="divide-y divide-slate-800" id="tasks"></div>
                 </div>
             </div>
 
+            <!-- Projects -->
+            <div class="bg-eva-card rounded-xl border border-slate-800 mb-6">
+                <div class="p-5 border-b border-slate-800">
+                    <h2 class="font-semibold">Направления / Проекты</h2>
+                </div>
+                <div class="p-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="projects"></div>
+            </div>
+
             <!-- Processes Monitoring -->
-            <div class="mt-6 bg-eva-card rounded-xl border border-slate-800">
+            <div class="bg-eva-card rounded-xl border border-slate-800">
                 <div class="p-5 border-b border-slate-800">
                     <h2 class="font-semibold">Мониторинг процессов</h2>
                 </div>
-                <div class="p-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="processes">
-                    <!-- filled by JS -->
-                </div>
+                <div class="p-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="processes"></div>
             </div>
         </main>
     </div>
 
     <script>
-        // Time
         function updateTime() {
             document.getElementById('time').textContent = new Date().toLocaleTimeString('ru-RU', {hour:'2-digit', minute:'2-digit'});
         }
@@ -144,7 +145,7 @@
 
         // Agents
         const agents = [
-            { name: 'EVA Frontend', status: 'Свободен', task: '—', color: 'bg-green-500' },
+            { name: 'EVA Frontend', status: 'В работе', task: 'Улучшение UI', color: 'bg-blue-500' },
             { name: 'EVA Backend Logic', status: 'Свободен', task: '—', color: 'bg-green-500' },
             { name: 'EVA Map & Integrations', status: 'Свободен', task: '—', color: 'bg-green-500' }
         ];
@@ -166,10 +167,10 @@
 
         // Tasks
         const tasks = [
-            { title: 'Сделать понятный интерфейс управления', assignee: 'EVA Frontend', status: 'В работе', statusColor: 'text-blue-400' },
-            { title: 'Добавить мониторинг процессов', assignee: 'EVA Backend Logic', status: 'Ожидает', statusColor: 'text-yellow-400' },
-            { title: 'Интегрировать отслеживание агентов', assignee: 'EVA Map & Integrations', status: 'Готово', statusColor: 'text-green-400' },
-            { title: 'Улучшить навигацию и UX', assignee: 'EVA Frontend', status: 'В работе', statusColor: 'text-blue-400' }
+            { title: 'Доработка интерфейса Coordination Center', assignee: 'EVA Frontend', status: 'В работе', statusColor: 'text-blue-400' },
+            { title: 'Интеграция мониторинга ботов', assignee: 'EVA Backend Logic', status: 'Ожидает', statusColor: 'text-yellow-400' },
+            { title: 'Добавление разделов проектов', assignee: 'EVA Frontend', status: 'Готово', statusColor: 'text-green-400' },
+            { title: 'Настройка статусов агентов', assignee: 'EVA Map & Integrations', status: 'В работе', statusColor: 'text-blue-400' }
         ];
         const tasksEl = document.getElementById('tasks');
         tasks.forEach(t => {
@@ -184,14 +185,33 @@
             `;
         });
 
+        // Projects
+        const projects = [
+            { name: 'KORTOGRAF', desc: 'Tennis Intelligence', tasks: '1 задача', progress: '0%' },
+            { name: 'EHA', desc: 'Tennis Intelligence', tasks: '1 задача', progress: '0%' },
+            { name: 'EMI', desc: 'Tennis Intelligence', tasks: '1 задача', progress: '0%' },
+            { name: 'EVA', desc: 'Core System', tasks: '3 задачи', progress: '33%' },
+            { name: 'Gateway', desc: 'Data Integration', tasks: '1 задача', progress: '0%' }
+        ];
+        const projEl = document.getElementById('projects');
+        projects.forEach(p => {
+            projEl.innerHTML += `
+                <div class="bg-slate-900/40 rounded-lg p-4 border border-slate-800">
+                    <div class="font-medium">${p.name}</div>
+                    <div class="text-xs text-gray-400 mt-1">${p.desc}</div>
+                    <div class="text-xs text-gray-500 mt-2">${p.tasks} · ${p.progress}</div>
+                </div>
+            `;
+        });
+
         // Processes
         const processes = [
-            { name: 'Сборка фронтенда', status: 'Завершено', time: '2 мин назад', ok: true },
-            { name: 'Проверка логики заявок', status: 'Работает', time: 'сейчас', ok: true },
+            { name: 'Сборка фронтенда', status: 'Завершено', time: '5 мин назад', ok: true },
             { name: 'Мониторинг агентов', status: 'Работает', time: 'сейчас', ok: true },
-            { name: 'Синхронизация данных', status: 'Ожидание', time: '5 мин', ok: true },
-            { name: 'Анализ логов', status: 'Завершено', time: '12 мин назад', ok: true },
-            { name: 'Резервное копирование', status: 'Запланировано', time: 'через 15 мин', ok: true }
+            { name: 'Синхронизация GitHub', status: 'Работает', time: 'сейчас', ok: true },
+            { name: 'Анализ задач', status: 'Завершено', time: '15 мин назад', ok: true },
+            { name: 'Резервное копирование', status: 'Запланировано', time: 'через 30 мин', ok: true },
+            { name: 'Проверка статусов', status: 'Работает', time: 'сейчас', ok: true }
         ];
         const procEl = document.getElementById('processes');
         processes.forEach(p => {
