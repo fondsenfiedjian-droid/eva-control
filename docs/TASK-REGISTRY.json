@@ -1,8 +1,41 @@
 {
   "project_id": "EVA-CONTROL-MERGE-001",
   "tasks": [
-    {"id": "EVA-CONTROL-MERGE-001.02-C", "operationId": "001.02-C", "title": "Идентифицировать оригиналы основного Coordination Center", "projectId": "control", "assigneeId": "grok", "priority": "critical", "status": "blocked", "result": "Оригинал недоступен без входа в ChatGPT Sites.", "evidence": "https://eva-coordination-center.whitecoconut5.chatgpt.site/", "nextStep": "Экспорт исходников владельцем."},
-    {"id": "EVA-CONTROL-MERGE-001.02-D", "operationId": "001.02-D", "title": "Резервные архивы и SHA-256", "projectId": "control", "assigneeId": "grok", "priority": "high", "status": "result_registered", "result": "Архив EVA Control проверен. Архив основного сайта не создан.", "evidence": "2076c75c33f50bc650ef27ba084325239a3e3760023afabe7082ea46f95c9379", "nextStep": "Архив основного сайта после экспорта."},
-    {"id": "EVA-CONTROL-MERGE-001.03", "operationId": "001.03", "title": "Изолированная ветка integration/eva-control-merge-001", "projectId": "control", "assigneeId": "grok", "priority": "high", "status": "in_progress", "result": "Ветка создана от main. main не изменён.", "evidence": "см. docs/HANDOVER.md", "nextStep": "001.04 после снятия блокера исходников."}
+    {
+      "id": "EVA-CONTROL-MERGE-001.02-C",
+      "operationId": "001.02-C",
+      "status": "closed_as_reported",
+      "result": "Handover names published source 971a5377bb018bbd12ba9204b56139b9158158d6, 124 files. Grok did not recount the tree and did not copy it here."
+    },
+    {
+      "id": "EVA-CONTROL-MERGE-001.02-D",
+      "operationId": "001.02-D",
+      "status": "result_registered",
+      "result": "Handover says source archives were verified. Live database export was not done. Truncated values were not copied."
+    },
+    {
+      "id": "EVA-CONTROL-MERGE-001.03",
+      "operationId": "001.03",
+      "status": "in_progress",
+      "result": "Branch was still b3ab9284bd3392fcb9e68ffec9e88c6b40ac5c34 before this documentation update. main unchanged."
+    },
+    {
+      "id": "EVA-CONTROL-MERGE-001.03-P",
+      "operationId": "001.03-P",
+      "status": "result_registered",
+      "result": "Local candidate only. Browser smoke was not passed by that executor. Not a deployed site."
+    },
+    {
+      "id": "EVA-CONTROL-MERGE-001.03-P.01",
+      "operationId": "001.03-P.01",
+      "status": "blocked",
+      "result": "No private canonical repository and no independent host. Third repository was not created."
+    },
+    {
+      "id": "EVA-CONTROL-MERGE-001.04",
+      "operationId": "001.04",
+      "status": "blocked",
+      "result": "Interface merge not started. Closed source is not in this public branch, and reconstruction is forbidden."
+    }
   ]
 }
