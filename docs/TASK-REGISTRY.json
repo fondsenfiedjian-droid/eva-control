@@ -29,13 +29,13 @@
       "id": "EVA-CONTROL-MERGE-001.03-P.01",
       "operationId": "001.03-P.01",
       "status": "blocked",
-      "result": "No private canonical repository and no independent host. Third repository was not created."
+      "result": "No private canonical repository and no independent host. Third repository was not created. Compatibility of main 52faa2ec checked 2026-12-30: high, no conflicts."
     },
     {
       "id": "EVA-CONTROL-MERGE-001.04",
       "operationId": "001.04",
       "status": "blocked",
-      "result": "Interface merge not started. Closed source is not in this public branch, and reconstruction is forbidden."
+      "result": "Interface merge not started. Closed source is not in this public branch, and reconstruction is forbidden. Compatibility check of 52faa2ec recorded."
     }
   ]
 }
