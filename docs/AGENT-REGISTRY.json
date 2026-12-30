@@ -1,0 +1,12 @@
+{
+  "project_id": "EVA-CONTROL-MERGE-001",
+  "note": "Онлайн-статус намеренно отсутствует.",
+  "agents": [
+    {"id": "owner", "name": "Игорь Козинский", "kind": "human", "powers": "Владелец. Приёмка и распоряжения.", "limits": "Пароль исполнителям не передаётся.", "lastAction": "Поставлена задача EVA-CONTROL-MERGE-001.", "lastActionAt": "2026-12-29T10:50:00.000Z", "results": "Техническое задание от 29.12.2026."},
+    {"id": "chatgpt", "name": "ChatGPT", "kind": "ai", "powers": "Автор опубликованного Coordination Center.", "limits": "Онлайн-статус не подтверждён. Параллельное исполнение этой задачи нужно приостановить.", "lastAction": "Сайт существует и закрыт входом.", "lastActionAt": null, "results": "Исходники не переданы."},
+    {"id": "grok", "name": "Grok", "kind": "ai", "powers": "Исполнитель 001.02 и ветки интеграции.", "limits": "Не публиковать, не менять main, не менять ядро Tennis Intelligence.", "lastAction": "Создана ветка и записаны документы передачи.", "lastActionAt": "2026-12-29T10:55:00.000Z", "results": "Архив EVA Control проверен. Основной сайт не изменён."},
+    {"id": "claude", "name": "Claude", "kind": "ai", "powers": "В реестре по заданию.", "limits": "Полномочия на эту операцию не выданы.", "lastAction": "Подтверждённого действия нет.", "lastActionAt": null, "results": "Нет."},
+    {"id": "gemini", "name": "Gemini", "kind": "ai", "powers": "В реестре по заданию.", "limits": "Полномочия на эту операцию не выданы.", "lastAction": "Подтверждённого действия нет.", "lastActionAt": null, "results": "Нет."},
+    {"id": "deepseek", "name": "DeepSeek", "kind": "ai", "powers": "В реестре по заданию.", "limits": "Полномочия на эту операцию не выданы.", "lastAction": "Подтверждённого действия нет.", "lastActionAt": null, "results": "Нет."}
+  ]
+}

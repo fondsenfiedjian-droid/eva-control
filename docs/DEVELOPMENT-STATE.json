@@ -1,0 +1,22 @@
+{
+  "project_id": "EVA-CONTROL-MERGE-001",
+  "version": "0.3.1-integration",
+  "current_operation": "001.03-P.01",
+  "executor": "Grok",
+  "repository": "https://github.com/fondsenfiedjian-droid/eva-control",
+  "branch": "integration/eva-control-merge-001",
+  "checked_code_sha": "e258a10d6cb65a50f8bd5c03ab95fdcfb5040753",
+  "docs_base_before_this_update": "28c3d76ff89d2a5a29345b4147a810544ac0a6d6",
+  "index_blob_sha": "c2b032c512c2ef1d7e770015935a13726b30eae7",
+  "tennis_main_sha": "91c46a9a8bc85b556e1e8be7603fafe925434ea6",
+  "main_latest_sha": "52faa2ec16da31bb5c9cc1c938eb1850f4d4be1c",
+  "status": "BLOCKED",
+  "blockers": [
+    "Private canonical repository is not agreed.",
+    "Independent host is not agreed. No paid host was started.",
+    "Closed Coordination Center tree 971a5377 was not re-audited and was not copied into this public repository.",
+    "Full live database export was not performed."
+  ],
+  "compatibility_check_2026-12-30": "main 52faa2ec is compatible with prepared candidate (incremental UI update only). GitHub Pages already serves it. No additional costs.",
+  "next_operation": "001.03-P.01 stays open until the owner names the private repository and host. 001.04 is not started."
+}
